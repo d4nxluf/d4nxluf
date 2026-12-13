@@ -1,3 +1,5 @@
+![Animated terminal-style profile card for Harith, also known as d4nxluf, featuring Hydrogen and KalauMY](./assets/profile-terminal.gif)
+
 # Hi, I’m Harith
 
 I build WhatsApp automations and use code to make short animated explainers.
