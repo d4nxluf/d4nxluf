@@ -1,16 +1,19 @@
-![Animated terminal profile for Harith, featuring Hydrogen and KalauMY](./assets/profile-terminal.gif)
+![Harith’s animated terminal banner](./assets/profile-terminal.gif)
 
-## About me
+# Automation for chats. Animation for stories.
 
-I’m Harith, a JavaScript builder working on chat automation and code-driven video. I build tools for WhatsApp communities and make short Bahasa Melayu explainers about Malaysia.
+Hi, I’m **Harith**. I use JavaScript to build tools for WhatsApp communities and create animated explainers about Malaysia.
 
-## Featured projects
+## What I’m building
 
-- **[Hydrogen](https://github.com/d4nxluf/hydrogen)** · A modular WhatsApp bot built with Node.js and Baileys. I work on group moderation, utility commands, and interactive chat features.
-- **KalauMY** · Short, fact-led explainers in Bahasa Melayu. I use Remotion and Three.js to turn narration into vertical animations.
+![Harith’s workspace: Hydrogen uses JavaScript, Node.js and Baileys. KalauMY uses JavaScript, Remotion and Three.js.](./assets/workspace-panel.svg)
 
-## Stack & activity
+**[Hydrogen](https://github.com/d4nxluf/hydrogen)** is a modular WhatsApp bot for group moderation and everyday utilities.
 
-![Core stack: JavaScript, Node.js, Baileys, Remotion and Three.js. Profile snapshot: two public repos, one pinned repo and two featured projects.](./assets/profile-dashboard.svg)
+**KalauMY** turns real-world Malaysian stories into short, fact-based animations in Bahasa Melayu.
 
-[Public repositories](https://github.com/d4nxluf?tab=repositories) · [Live GitHub contribution graph](https://github.com/d4nxluf#js-contribution-activity)
+Interested in contributing to Hydrogen? Start with a [bug report or idea](https://github.com/d4nxluf/hydrogen/issues). Small documentation fixes are welcome too.
+
+---
+
+[Public repositories](https://github.com/d4nxluf?tab=repositories) · [GitHub contributions](https://github.com/d4nxluf#js-contribution-activity)
