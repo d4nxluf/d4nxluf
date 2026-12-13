@@ -1,0 +1,32 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 680 244" role="img" aria-labelledby="title desc">
+  <title id="title">Harith’s build log</title>
+  <desc id="desc">Hydrogen: JavaScript, Node.js and Baileys. KalauMY: JavaScript, Remotion and Three.js.</desc>
+  <defs>
+    <linearGradient id="panel" x1="0" x2="1" y1="0" y2="1" gradientUnits="objectBoundingBox">
+      <stop stop-color="#111d24"/><stop offset="1" stop-color="#0b1019"/>
+    </linearGradient>
+  </defs>
+  <rect x="1" y="1" width="678" height="242" rx="18" fill="#090e15" stroke="#304154" stroke-width="2"/>
+  <path d="M2 44h676" stroke="#263646"/>
+  <g fill="#71e8c5" font-family="monospace" font-size="18" font-weight="bold">
+    <text x="24" y="29">&gt; workspace</text>
+  </g>
+  <g fill="#485d71"><circle cx="627" cy="23" r="4"/><circle cx="641" cy="23" r="4"/><circle cx="655" cy="23" r="4"/></g>
+  <g font-family="system-ui, sans-serif">
+    <rect x="18" y="58" width="644" height="76" rx="11" fill="url(#panel)" stroke="#2d554c"/>
+    <rect x="18" y="150" width="644" height="76" rx="11" fill="url(#panel)" stroke="#43395a"/>
+    <g stroke-linecap="round" stroke-linejoin="round" fill="none" stroke-width="2.5">
+      <rect x="34" y="74" width="44" height="44" rx="9" fill="#143731" stroke="none"/>
+      <path d="M46 90l7 7-7 7m12 0h9" stroke="#71e8c5"/>
+      <rect x="34" y="166" width="44" height="44" rx="9" fill="#30253f" stroke="none"/>
+      <rect x="44" y="177" width="24" height="22" rx="4" stroke="#d7b7ff"/>
+      <path d="M53 183l8 5-8 5z" stroke="#d7b7ff"/>
+    </g>
+    <g fill="#f1f5fb" font-size="27" font-weight="700">
+      <text x="96" y="92">Hydrogen</text>
+      <text x="96" y="184">KalauMY</text>
+    </g>
+    <text x="97" y="116" fill="#a6dccc" font-size="19">JavaScript / Node.js / Baileys</text>
+    <text x="97" y="208" fill="#d5c4ed" font-size="19">JavaScript / Remotion / Three.js</text>
+  </g>
+</svg>
